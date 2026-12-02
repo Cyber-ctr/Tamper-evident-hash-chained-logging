@@ -1,0 +1,6 @@
+cryptography
+psutil
+numpy
+pandas
+matplotlib
+pytest
